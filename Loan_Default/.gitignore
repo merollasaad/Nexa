@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Secrets (never commit)
+.streamlit/secrets.toml
+
+# Not needed for deployment (large / raw / superseded)
+Final Loan Data.csv
+loan_dashboard.html
+dashboard_final.py

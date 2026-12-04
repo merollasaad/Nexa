@@ -1,0 +1,9 @@
+[server]
+maxUploadSize = 20          # MB, for the batch CSV uploader
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"              # charts use a light Plotly template
+primaryColor = "#2563eb"

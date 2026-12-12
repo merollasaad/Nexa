@@ -53,7 +53,7 @@ pip install -r requirements.txt
 python combined_dashboard.py
 ```
 
-Then open http://127.0.0.1:8050
+
 
 ## deployment/
 

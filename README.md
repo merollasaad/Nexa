@@ -15,6 +15,7 @@ Two end-to-end machine learning projects on classification, plus a combined Stre
 Nexa/
 ├── churn/        Churn project: cleaning, EDA, clustering, modeling, dashboard
 ├── loan/         Loan project: EDA, modeling, dashboard
+├── combined_dashboard/   One Dash dashboard that combines both projects (runs locally)
 ├── deployment/   The Streamlit app (unified_app.py is the main file)
 └── README.md
 ```
@@ -41,6 +42,18 @@ Each project folder keeps its notebooks and data files side by side, so every no
 | Cleaning and EDA | `loan_EDA_final.ipynb`, `loan_clean.csv` |
 | Modeling | `Loan_Modling_try_to_improve.ipynb`, `Loan_HistGB_BM.ipynb`, `loan_model.joblib` |
 | Dashboard | `dashboard_final.py`, `loan_dashboard.html` |
+
+## combined_dashboard/
+
+A single Dash + Plotly dashboard that combines the loan and churn projects in one interface. It runs locally:
+
+```
+cd combined_dashboard
+pip install -r requirements.txt
+python combined_dashboard.py
+```
+
+Then open http://127.0.0.1:8050
 
 ## deployment/
 

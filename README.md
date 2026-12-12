@@ -7,7 +7,7 @@ Two end-to-end machine learning projects on classification, plus a combined Stre
 | Bank customer churn | Predict which customers are likely to leave | `churn/` |
 | Loan default | Predict which loans are likely to default | `loan/` |
 
-**Live app:** _add your Streamlit link here_
+**Live app:** _(https://nexa-ml.streamlit.app/)_
 
 ## Repository structure
 
@@ -16,7 +16,7 @@ Nexa/
 ├── churn/        Churn project: cleaning, EDA, clustering, modeling, dashboard
 ├── loan/         Loan project: EDA, modeling, dashboard
 ├── combined_dashboard/   One Dash dashboard that combines both projects (runs locally)
-├── deployment/   The Streamlit app (unified_app.py is the main file)
+├── deployment/   The Streamlit app (nexa-ml_app.py is the main file)
 └── README.md
 ```
 
@@ -64,5 +64,5 @@ To run it locally:
 ```
 cd deployment
 pip install -r requirements.txt
-streamlit run unified_app.py
+streamlit run nexa-ml_app.py
 ```

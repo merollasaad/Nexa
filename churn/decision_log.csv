@@ -1,0 +1,18 @@
+issue,columns,action,reason,rows_affected
+Missing values,all,None found - no imputation,0 NaNs / blank strings in every column,0
+Full-row duplicates,all,None found,duplicated() == 0,0
+Duplicate key,CustomerId,None found - unique per row (1 row = 1 customer),nunique == len,0
+Category text consistency,"Geography, Gender",Stripped/title-cased; no variants found,3 and 2 clean labels,0
+Validation: CreditScore out of 300-850,-,No invalid values,Domain rule check,0
+Validation: Age out of 18-100,-,No invalid values,Domain rule check,0
+Validation: Tenure out of 0-10,-,No invalid values,Domain rule check,0
+Validation: Negative Balance/Salary,-,No invalid values,Domain rule check,0
+"Validation: Binary cols not in {0,1}",-,No invalid values,Domain rule check,0
+Validation: NumOfProducts not in 1-4,-,No invalid values,Domain rule check,0
+IQR outliers,CreditScore,Retained (flagged as feature where useful),"Plausible real values (e.g. older customers, 3-4 products)",15
+IQR outliers,Age,Retained (flagged as feature where useful),"Plausible real values (e.g. older customers, 3-4 products)",359
+IQR outliers,Balance,Retained (flagged as feature where useful),"Plausible real values (e.g. older customers, 3-4 products)",0
+IQR outliers,NumOfProducts,Retained (flagged as feature where useful),"Plausible real values (e.g. older customers, 3-4 products)",60
+Non-informative columns,"RowNumber, Surname",Dropped,Row index / name carry no causal signal and Surname is PII; CustomerId kept as identifier only,10000
+Dtypes,"Geography, Gender, binaries",Cast to category / int8,Memory + semantic correctness,0
+Feature engineering,16 new features + one-hot,"Created, see data dictionary",Domain-driven; all derived from fields known at prediction time; Exited never used to build features,10000
